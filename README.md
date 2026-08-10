@@ -62,15 +62,6 @@
 | **지능형 교통 관제 시스템** | 객체 탐지 결과와 LLM Function Calling을 연결한 관제 일지 자동 생성 | [LLM](https://github.com/kjongrok/LLM) · [시연 영상](https://youtu.be/dR177JPcxXM) |
 | **항공편 지연 예측** | 약 25만 건 데이터 전처리, 불균형 데이터의 Recall 중심 모델 비교와 Streamlit 연결 | [Machine Learning](https://github.com/kjongrok/Machine_Learning) · [시연 영상](https://youtu.be/K5FKWHqEpRM) |
 
-## GitHub Activity
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kjongrok&show_icons=true&hide_border=true&theme=transparent&title_color=159A9C&icon_color=159A9C&text_color=586069)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kjongrok&layout=compact&hide_border=true&theme=transparent&title_color=159A9C&text_color=586069)
-
-</div>
-
 ---
 
 <div align="center">
